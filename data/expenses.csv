@@ -1,0 +1,201 @@
+Date,Category,Amount,Payment_Method,Description
+2026-03-06,Transport,1420.82,Cash,Transaction 1
+2026-03-22,Entertainment,1178.0,UPI,Transaction 2
+2026-02-05,Bills,1464.65,Credit Card,Transaction 3
+2026-04-24,Entertainment,1140.24,Cash,Transaction 4
+2026-02-25,Bills,1120.79,Net Banking,Transaction 5
+2026-03-07,Bills,1004.77,Net Banking,Transaction 6
+2026-03-28,Health,965.95,Net Banking,Transaction 7
+2026-01-15,Transport,564.56,Cash,Transaction 8
+2026-01-15,Rent,921.4,Cash,Transaction 9
+2026-01-16,Entertainment,328.05,Cash,Transaction 10
+2026-03-12,Bills,276.4,Cash,Transaction 11
+2026-03-27,Bills,1242.15,Net Banking,Transaction 12
+2026-01-25,Food,1437.93,UPI,Transaction 13
+2026-01-28,Health,997.05,Cash,Transaction 14
+2026-01-29,Shopping,379.23,Cash,Transaction 15
+2026-03-22,Health,170.18,Credit Card,Transaction 16
+2026-03-20,Shopping,899.11,Net Banking,Transaction 17
+2026-03-17,Health,75.37,Cash,Transaction 18
+2026-04-15,Rent,675.44,Cash,Transaction 19
+2026-04-16,Entertainment,1128.73,Credit Card,Transaction 20
+2026-02-04,Entertainment,1037.49,Net Banking,Transaction 21
+2026-04-23,Shopping,1461.27,Net Banking,Transaction 22
+2026-01-18,Health,1235.13,Credit Card,Transaction 23
+2026-04-13,Rent,1316.94,Cash,Transaction 24
+2026-04-20,Rent,1257.4,UPI,Transaction 25
+2026-03-20,Food,424.84,UPI,Transaction 26
+2026-01-01,Bills,866.1,UPI,Transaction 27
+2026-02-07,Rent,419.94,Net Banking,Transaction 28
+2026-02-07,Rent,1171.4,Net Banking,Transaction 29
+2026-04-03,Entertainment,1284.24,Cash,Transaction 30
+2026-03-23,Bills,1379.7,UPI,Transaction 31
+2026-02-08,Transport,455.41,Credit Card,Transaction 32
+2026-03-26,Transport,1150.94,Cash,Transaction 33
+2026-01-02,Food,737.9,Credit Card,Transaction 34
+2026-01-09,Entertainment,905.01,Net Banking,Transaction 35
+2026-02-15,Rent,1123.55,Net Banking,Transaction 36
+2026-04-01,Rent,432.3,Cash,Transaction 37
+2026-04-09,Bills,406.07,Net Banking,Transaction 38
+2026-02-21,Food,966.64,UPI,Transaction 39
+2026-04-26,Transport,1134.6,Credit Card,Transaction 40
+2026-02-06,Rent,842.75,Net Banking,Transaction 41
+2026-04-05,Health,1334.05,UPI,Transaction 42
+2026-02-21,Food,745.86,Net Banking,Transaction 43
+2026-02-13,Transport,547.84,Cash,Transaction 44
+2026-03-14,Transport,843.32,Cash,Transaction 45
+2026-04-03,Shopping,1059.82,Credit Card,Transaction 46
+2026-01-24,Rent,736.64,Credit Card,Transaction 47
+2026-03-03,Rent,1127.53,Credit Card,Transaction 48
+2026-04-02,Shopping,214.66,Cash,Transaction 49
+2026-01-28,Bills,821.74,Net Banking,Transaction 50
+2026-03-07,Shopping,607.87,UPI,Transaction 51
+2026-02-05,Shopping,1101.48,UPI,Transaction 52
+2026-03-16,Bills,1214.87,UPI,Transaction 53
+2026-02-01,Rent,174.66,Cash,Transaction 54
+2026-04-29,Health,839.3,Credit Card,Transaction 55
+2026-01-15,Food,1207.11,Credit Card,Transaction 56
+2026-02-03,Transport,858.01,Cash,Transaction 57
+2026-03-03,Rent,632.2,UPI,Transaction 58
+2026-03-28,Bills,57.04,UPI,Transaction 59
+2026-03-20,Food,313.03,Credit Card,Transaction 60
+2026-04-23,Bills,20.72,Credit Card,Transaction 61
+2026-02-21,Rent,63.71,Credit Card,Transaction 62
+2026-02-12,Rent,737.6,Net Banking,Transaction 63
+2026-01-03,Food,1339.38,Cash,Transaction 64
+2026-01-22,Food,172.61,Cash,Transaction 65
+2026-02-12,Bills,1332.98,Net Banking,Transaction 66
+2026-02-09,Shopping,1036.4,UPI,Transaction 67
+2026-01-02,Rent,1332.43,Credit Card,Transaction 68
+2026-04-15,Rent,426.68,Net Banking,Transaction 69
+2026-01-07,Food,1196.82,Cash,Transaction 70
+2026-01-17,Rent,728.45,Credit Card,Transaction 71
+2026-02-19,Entertainment,173.04,Cash,Transaction 72
+2026-01-28,Health,997.03,Credit Card,Transaction 73
+2026-04-14,Health,538.16,Credit Card,Transaction 74
+2026-03-04,Health,1222.55,Cash,Transaction 75
+2026-02-13,Bills,106.77,Cash,Transaction 76
+2026-01-03,Rent,135.43,Net Banking,Transaction 77
+2026-01-03,Rent,840.24,Net Banking,Transaction 78
+2026-04-28,Entertainment,254.24,Net Banking,Transaction 79
+2026-04-02,Food,1468.27,Cash,Transaction 80
+2026-01-20,Entertainment,868.36,Cash,Transaction 81
+2026-01-08,Transport,728.24,Cash,Transaction 82
+2026-02-03,Shopping,183.3,Cash,Transaction 83
+2026-02-19,Transport,875.23,Credit Card,Transaction 84
+2026-03-02,Health,225.19,UPI,Transaction 85
+2026-01-24,Shopping,622.11,Net Banking,Transaction 86
+2026-02-04,Shopping,1058.56,Net Banking,Transaction 87
+2026-03-13,Bills,1292.51,Cash,Transaction 88
+2026-03-07,Food,1001.44,UPI,Transaction 89
+2026-04-30,Shopping,75.27,Credit Card,Transaction 90
+2026-01-24,Entertainment,1301.17,Cash,Transaction 91
+2026-04-26,Shopping,634.71,Net Banking,Transaction 92
+2026-02-07,Health,415.94,Cash,Transaction 93
+2026-04-18,Health,1107.48,Net Banking,Transaction 94
+2026-02-20,Transport,978.79,Net Banking,Transaction 95
+2026-02-10,Shopping,627.74,Cash,Transaction 96
+2026-04-04,Entertainment,639.78,Credit Card,Transaction 97
+2026-04-20,Bills,63.36,UPI,Transaction 98
+2026-03-10,Shopping,958.05,UPI,Transaction 99
+2026-04-11,Transport,32.34,Cash,Transaction 100
+2026-01-31,Food,243.61,Net Banking,Transaction 101
+2026-04-10,Food,576.38,Credit Card,Transaction 102
+2026-01-01,Food,965.26,Net Banking,Transaction 103
+2026-02-28,Entertainment,1373.44,UPI,Transaction 104
+2026-03-29,Transport,429.24,Net Banking,Transaction 105
+2026-01-30,Food,499.96,UPI,Transaction 106
+2026-02-18,Food,374.92,Net Banking,Transaction 107
+2026-04-13,Health,1264.39,Cash,Transaction 108
+2026-04-03,Shopping,1466.74,Cash,Transaction 109
+2026-04-01,Transport,1210.6,Cash,Transaction 110
+2026-03-14,Bills,1174.99,Cash,Transaction 111
+2026-04-07,Health,1288.74,Net Banking,Transaction 112
+2026-01-17,Health,1137.77,Cash,Transaction 113
+2026-04-30,Health,335.77,Net Banking,Transaction 114
+2026-04-23,Shopping,337.64,Net Banking,Transaction 115
+2026-02-13,Health,339.42,UPI,Transaction 116
+2026-04-27,Health,512.65,Cash,Transaction 117
+2026-04-01,Health,410.99,Credit Card,Transaction 118
+2026-01-14,Entertainment,1303.61,UPI,Transaction 119
+2026-03-10,Food,794.34,Cash,Transaction 120
+2026-04-09,Transport,662.76,Cash,Transaction 121
+2026-02-04,Bills,937.68,Credit Card,Transaction 122
+2026-01-08,Bills,1424.95,UPI,Transaction 123
+2026-01-09,Transport,1117.02,UPI,Transaction 124
+2026-02-06,Food,1107.38,Cash,Transaction 125
+2026-01-27,Bills,557.76,Credit Card,Transaction 126
+2026-04-05,Entertainment,877.02,Cash,Transaction 127
+2026-02-03,Bills,83.85,Net Banking,Transaction 128
+2026-03-06,Food,121.59,Credit Card,Transaction 129
+2026-01-12,Rent,99.37,UPI,Transaction 130
+2026-03-28,Bills,300.15,Credit Card,Transaction 131
+2026-03-08,Food,339.35,Net Banking,Transaction 132
+2026-04-05,Transport,598.56,Net Banking,Transaction 133
+2026-03-29,Transport,1199.14,Cash,Transaction 134
+2026-01-06,Transport,138.44,Net Banking,Transaction 135
+2026-04-09,Bills,555.76,Cash,Transaction 136
+2026-03-06,Rent,1367.66,Cash,Transaction 137
+2026-02-27,Food,483.42,Cash,Transaction 138
+2026-01-26,Food,852.9,Credit Card,Transaction 139
+2026-02-21,Transport,356.43,Cash,Transaction 140
+2026-03-31,Shopping,378.99,UPI,Transaction 141
+2026-01-02,Shopping,1016.51,UPI,Transaction 142
+2026-02-28,Entertainment,51.73,Credit Card,Transaction 143
+2026-02-24,Rent,348.97,UPI,Transaction 144
+2026-02-17,Transport,1417.58,Cash,Transaction 145
+2026-02-14,Shopping,482.59,UPI,Transaction 146
+2026-02-17,Entertainment,190.65,Credit Card,Transaction 147
+2026-03-20,Bills,1457.68,UPI,Transaction 148
+2026-03-01,Rent,782.14,Cash,Transaction 149
+2026-04-03,Entertainment,59.12,Net Banking,Transaction 150
+2026-04-08,Rent,1443.41,Credit Card,Transaction 151
+2026-01-06,Shopping,462.66,Cash,Transaction 152
+2026-02-20,Bills,218.52,Cash,Transaction 153
+2026-04-09,Shopping,467.05,Credit Card,Transaction 154
+2026-02-02,Bills,858.18,UPI,Transaction 155
+2026-03-30,Bills,1496.57,Net Banking,Transaction 156
+2026-04-13,Food,109.24,Net Banking,Transaction 157
+2026-03-22,Entertainment,532.19,UPI,Transaction 158
+2026-01-10,Transport,155.2,UPI,Transaction 159
+2026-01-07,Entertainment,764.31,Cash,Transaction 160
+2026-01-27,Health,834.47,Net Banking,Transaction 161
+2026-02-06,Entertainment,839.99,Cash,Transaction 162
+2026-01-16,Shopping,189.67,Cash,Transaction 163
+2026-01-13,Shopping,494.74,UPI,Transaction 164
+2026-04-26,Shopping,459.1,Net Banking,Transaction 165
+2026-03-03,Transport,154.59,UPI,Transaction 166
+2026-01-03,Food,1015.45,Credit Card,Transaction 167
+2026-04-11,Shopping,766.11,Cash,Transaction 168
+2026-03-28,Health,573.94,Credit Card,Transaction 169
+2026-01-27,Bills,707.23,UPI,Transaction 170
+2026-04-29,Health,770.91,Cash,Transaction 171
+2026-01-17,Bills,308.49,Credit Card,Transaction 172
+2026-04-27,Food,399.51,Credit Card,Transaction 173
+2026-03-23,Transport,1358.65,UPI,Transaction 174
+2026-02-24,Bills,1031.6,Credit Card,Transaction 175
+2026-04-29,Bills,875.63,Net Banking,Transaction 176
+2026-01-09,Rent,1401.05,Net Banking,Transaction 177
+2026-02-07,Rent,111.56,Credit Card,Transaction 178
+2026-04-22,Food,705.27,Credit Card,Transaction 179
+2026-01-05,Food,153.43,Net Banking,Transaction 180
+2026-03-15,Entertainment,1282.74,Credit Card,Transaction 181
+2026-04-23,Shopping,494.78,UPI,Transaction 182
+2026-02-09,Entertainment,1021.13,Net Banking,Transaction 183
+2026-04-22,Shopping,821.85,UPI,Transaction 184
+2026-04-08,Transport,576.04,Credit Card,Transaction 185
+2026-03-20,Bills,1493.54,UPI,Transaction 186
+2026-02-09,Bills,293.39,Cash,Transaction 187
+2026-04-04,Entertainment,1329.84,Net Banking,Transaction 188
+2026-04-20,Transport,691.89,UPI,Transaction 189
+2026-04-14,Transport,348.1,UPI,Transaction 190
+2026-04-20,Shopping,41.86,Cash,Transaction 191
+2026-04-12,Transport,628.19,Credit Card,Transaction 192
+2026-02-26,Rent,907.3,Net Banking,Transaction 193
+2026-03-21,Shopping,553.54,Net Banking,Transaction 194
+2026-01-13,Food,463.53,UPI,Transaction 195
+2026-01-17,Entertainment,324.55,UPI,Transaction 196
+2026-01-19,Rent,13.02,Credit Card,Transaction 197
+2026-02-26,Entertainment,273.24,Credit Card,Transaction 198
+2026-04-22,Bills,1498.96,Net Banking,Transaction 199
+2026-04-29,Food,119.25,Net Banking,Transaction 200
